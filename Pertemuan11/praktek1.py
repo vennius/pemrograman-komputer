@@ -15,11 +15,10 @@ buttons = input("Tekan Tombol: ").split(" ")
 def get_letter(number):
     for i in numpad:
         if i[0] == number[0]:
-            number_len = len(number)
-            return i[1][number_len - 1]
-words = []
+            return i[1][len(number) - 1]
+words = ""
 
 for i in buttons:
-    words.append(get_letter(i))
+    words = f"{words}{get_letter(i)}"
 
-print("".join(words))
+print(words)
